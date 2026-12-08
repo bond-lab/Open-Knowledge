@@ -1,0 +1,97 @@
+% Two-page (one sheet, double-sided) peer review form for the week 8 (8 December) workshop.
+% The questions are those on the workshop page and in wk-08-workshop.tex.
+% Build: latexmk -lualatex handout-wk-08-review.tex
+\documentclass[11pt,a4paper]{article}
+
+\usepackage{fontspec}
+\setmainfont{TeX Gyre Pagella}
+\setsansfont{TeX Gyre Heros}
+\usepackage[top=13mm,bottom=11mm,left=18mm,right=18mm]{geometry}
+\usepackage{enumitem}
+\usepackage{amssymb}  % \square
+\usepackage{tikz}   % for \foreach
+\input{dates.tex}   % generated from web/weeks.toml
+\usepackage[hidelinks]{hyperref}
+\input{pdfmeta.tex}
+\hypersetup{
+     pdftitle={Open Knowledge: Peer review form},
+     pdfauthor={Francis Bond}
+   }
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+
+% ruled space to write in
+\newcommand{\lines}[1]{%
+  \par
+  \foreach \i in {1,...,#1}{\vspace{2.7ex}\rule{\linewidth}{0.4pt}\par}%
+  \vspace{0.8ex}%
+}
+\newcommand{\ask}[1]{{\footnotesize #1}}
+
+\begin{document}
+
+{\sffamily\Large\bfseries Peer review form}
+
+\vspace{1ex}
+{\footnotesize Writer: \rule{45mm}{0.4pt}\qquad Reviewer:
+  \rule{45mm}{0.4pt}\qquad Open Knowledge, \dateWorkshop}
+
+\vspace{1.5ex}
+Read the whole draft once before you write anything.  Write at least one
+sentence for each topic; you can also mark comments on the draft and summarise
+them here.
+
+\begin{enumerate}[leftmargin=*,itemsep=1.5ex,topsep=1.2ex]
+
+\item \textbf{Content and argument}
+  \ask{What is the main thesis or research question?  Is the argument clear
+    and sustained throughout?  Which claims need more evidence or better
+    support?}
+  \lines{6}
+
+\item \textbf{Structure and clarity}
+  \ask{Are the abstract, introduction, body and conclusion present and
+    effective?  Does the paper flow logically?  Are the paragraphs coherent?}
+  \lines{6}
+
+\item \textbf{Use of sources}
+  \ask{Are there at least 5 reliable sources (2 or more scholarly)?  Are they
+    integrated and evaluated, not just dropped in?  Are the citations and
+    references consistent, and in APA~7?}
+  \lines{6}
+
+\newpage
+\item \textbf{Language and style}
+  \ask{Is the tone appropriate for an academic audience?  Are there recurring
+    grammar or style problems that affect clarity?}
+  \lines{7}
+
+\item \textbf{Suggestions for improvement}
+
+  \ask{The strongest part of the paper:}
+  \lines{6}
+  \ask{One concrete change before final submission:}
+  \lines{6}
+
+\item \textbf{Overall assessment}\quad
+  $\square$~Perfect\qquad $\square$~Minor revision\qquad
+  $\square$~Major revision\qquad $\square$~Reject
+
+\end{enumerate}
+
+\vspace{0.5ex}
+\hrule
+\vspace{1ex}
+
+{\footnotesize \textbf{Point at a sentence.}  ``The argument is unclear'' does
+  not help the writer; ``the second paragraph claims X, but the source you
+  cite says Y'' does.\\[0.6ex]
+  \textbf{Then talk to the writer}, and post your written review in the forum
+  afterwards.}
+
+\end{document}
+%%% Local Variables:
+%%% coding: utf-8
+%%% mode: latex
+%%% TeX-engine: luatex
+%%% End:
